@@ -1,0 +1,120 @@
+{
+  "combos": [
+    {
+      "id": "c1",
+      "nombre": "Seul Brunch + Espresso Matcha",
+      "descripcion": "Huevos revueltos con tomates cherry, 2 tostadas y kimchi.",
+      "precio": 5000.0,
+      "imagen": "img/menus/menu1.webp",
+      "alt": "Un sandwich"
+    },
+    {
+      "id": "c2",
+      "nombre": "Bowl Tofu Marinado + Coca Cola",
+      "descripcion": "Bowl con base de arroz, mix de vegetales de temporada salteados.",
+      "precio": 7500.0,
+      "imagen": "img/menus/menu2.webp",
+      "alt": "Un bowl de Tofu"
+    },
+    {
+      "id": "c3",
+      "nombre": "Sándwich Pollo Gochu + Strawberry Fresh",
+      "descripcion": "Sándwich con pollo salteado y salsa a base de ají picante coreano.",
+      "precio": 4000.0,
+      "imagen": "img/menus/menu3.webp",
+      "alt": "Sandwich de Pollo"
+    },
+    {
+      "id": "c4",
+      "nombre": "Udon Japones + Jugo",
+      "descripcion": "El udon es un tipo de fideo grueso hecho de harina de trigo, popular en la comida japonesa.",
+      "precio": 6750.0,
+      "imagen": "img/menus/menu4.jpg",
+      "alt": "Udon Japones"
+    }
+  ],
+  "bebidas": [
+    {
+      "id": "b1",
+      "nombre": "Espresso con Matcha",
+      "descripcion": "Si te encanta el matcha y el espresso, ¡esta bebida única combina lo mejor de ambos mundos! matcha con espresso.",
+      "precio": 2600.0,
+      "imagen": "img/bebidas/bebida1.webp",
+      "alt": "Espresso con Matcha"
+    },
+    {
+      "id": "b2",
+      "nombre": "Strawberry FRESH",
+      "descripcion": "Bebida refrescante sabor a frutilla.",
+      "precio": 2300.0,
+      "imagen": "img/bebidas/bebida2.png",
+      "alt": "Strawberry FRESH"
+    },
+    {
+      "id": "b3",
+      "nombre": "Lavanda mocha blanco",
+      "descripcion": "El Lavanda Mocha Blanco es una bebida que combina la cremosidad del chocolate blanco con un toque floral de lavanda.",
+      "precio": 3000.0,
+      "imagen": "img/bebidas/bebida3.png",
+      "alt": "Lavanda mocha blanco"
+    },
+    {
+      "id": "b4",
+      "nombre": "Bubble Tea",
+      "descripcion": "El bubble tea, también conocido como té de burbujas o boba, es una bebida originaria de Taiwán que ha ganado popularidad mundial gracias a su combinación única de té, leche, endulzantes y perlas de tapioca.",
+      "precio": 2500.0,
+      "imagen": "img/bebidas/bebida4.jpg",
+      "alt": "Bubble Tea"
+    },
+    {
+      "id": "b5",
+      "nombre": "Cafe Seul",
+      "descripcion": "Breve descripción del producto inspirada en algún anime o sabor.",
+      "precio": 2200.0,
+      "imagen": "img/bebidas/bebida5.webp",
+      "alt": "Cafe Seul"
+    }
+  ],
+  "postres": [
+    {
+      "id": "p1",
+      "nombre": "Pastel Kon",
+      "descripcion": "¡Nuestro querido amigo de Bleach tiene su propio pastel! Este sabor es dulce y único al mismo tiempo, igual que Kon.",
+      "precio": 1500.0,
+      "imagen": "img/postres/postre1.webp",
+      "alt": "Pastel Kon"
+    },
+    {
+      "id": "p2",
+      "nombre": "Macarons de Pokemón",
+      "descripcion": "¡Las Pokebolas también se pueden hacer con macarrones!.",
+      "precio": 3000.0,
+      "imagen": "img/postres/postre2.webp",
+      "alt": "Macarons de Pokemón"
+    },
+    {
+      "id": "p3",
+      "nombre": "Creampuffs de Totoro",
+      "descripcion": "Así como en Mi vecino Totoro, la magia está en las pequeñas cosas lindas. Y ¿qué puede ser más lindo que estos creampuffs de Totoro?",
+      "precio": 2800.0,
+      "imagen": "img/postres/postre3.jpg",
+      "alt": "Creampuffs de Totoro"
+    },
+    {
+      "id": "p4",
+      "nombre": "Cheesecake japones",
+      "descripcion": "Cheesecake suave como una esponja, delicioso!",
+      "precio": 5000.0,
+      "imagen": "img/postres/postre4.jpg",
+      "alt": "Cheesecake japones"
+    },
+    {
+      "id": "p5",
+      "nombre": "Torta de Té Verde Matcha",
+      "descripcion": "Tarta de matcha con capas de bizcocho verde brillante.",
+      "precio": 4500.0,
+      "imagen": "img/postres/postre5.webp",
+      "alt": "Torta de Té Verde Matcha"
+    }
+  ]
+}
